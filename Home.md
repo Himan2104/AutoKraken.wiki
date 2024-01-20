@@ -1,6 +1,6 @@
 Welcome to the AutoKraken wiki!
 
-## Installation
+## Install
 
 ## Usage
 
