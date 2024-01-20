@@ -9,7 +9,7 @@ If you would like to install and use the application/package you can find detail
 All usage related information exists [here](Usage)
 
 ## Contribution
-If you would like to contribute to the project please go through the information given on the [contribution page](Contribution Guidelines) and contact one of the maintainers.
+If you would like to contribute to the project please go through the information given on the [contribution page](ContributionGuidelines) and contact one of the maintainers.
 
 ## Documentation
 
